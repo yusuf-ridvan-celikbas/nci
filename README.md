@@ -43,7 +43,7 @@ nCi is free. A one-time Supporter purchase on Google Play adds extra colours, a 
 
 ## Contact
 
-Ideas, requests or a problem? Email **nci.app.contact.shrink838@aleeas.com** (also in the app under Settings → About & contact).
+Ideas, requests or a problem? Email **support@jrvsh.com** (also in the app under Settings → About & contact).
 
 ## License
 
